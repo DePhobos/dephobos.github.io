@@ -323,7 +323,7 @@ footer code{font-size:.85em}
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-helm">Helm</button></li>
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-argo">ArgoCD (GitOps)</button></li>
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-linux">Linux</button></li>
-        <li><span class="chip">Istio</span></li>
+        <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-istio">Istio</button></li>
         <li><span class="chip">Nginx</span></li>
       </ul>
       <div class="note" id="n-k8s" hidden><h4>Kubernetes</h4>
@@ -345,6 +345,10 @@ footer code{font-size:.85em}
       <div class="note" id="n-linux" hidden><h4>Linux</h4>
         <p data-l="en">I moved ticket machines for metro and suburban rail payments from Windows to Astra Linux, a Russian Debian-based OS: installed the system, found and configured drivers for the hardware, and rolled it out with Ansible. I also wrote an idempotent Ansible role for OS updates on 60,000 bus fare validators.</p>
         <p data-l="ru">Перевёл билетные автоматы платёжных систем метро и ЦППК с Windows на Astra Linux: ставил систему, подбирал и настраивал драйверы под оборудование, раскатывал через Ansible. Написал идемпотентную Ansible-роль обновления ОС для 60 000 устройств.</p>
+      </div>
+      <div class="note" id="n-istio" hidden><h4>Istio</h4>
+        <p data-l="en">Worked with Istio at Alfa-Bank on production Kubernetes services: issued and rotated certificates for Istio (mTLS), helped diagnose service-to-service traffic issues (routing, sidecar proxies), and used Grafana/Prometheus metrics.</p>
+        <p data-l="ru">Работал с Istio в Альфа-Банке на production-сервисах Kubernetes: выпускал и ротировал сертификаты для Istio (mTLS), участвовал в диагностике проблем с трафиком между сервисами (маршрутизация, sidecar-прокси), смотрел метрики в Grafana/Prometheus.</p>
       </div>
     </div>
 
