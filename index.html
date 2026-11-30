@@ -206,17 +206,17 @@ footer code{font-size:.85em}
     </p>
     <h1><span data-l="en">Gleb Bakhtin</span><span data-l="ru">Глеб Бахтин</span></h1>
     <p class="lead">
-      <span data-l="en">SRE and DevOps engineer in Moscow with six years in IT. I keep high-load systems reliable and automate how software is built, shipped and run.</span>
-      <span data-l="ru">SRE и DevOps-инженер из Москвы, шесть лет в IT. Отвечаю за надёжность высоконагруженных систем и автоматизирую то, как софт собирается, выкатывается и работает.</span>
+      <span data-l="en">SRE and DevOps engineer in Moscow: 2.5+ years in DevOps and SRE, six years in IT overall. I keep high-load systems reliable, investigate incidents and cut cloud costs.</span>
+      <span data-l="ru">SRE и DevOps-инженер из Москвы: 2,5+ года в DevOps и SRE, шесть лет в IT. Слежу за надёжностью высоконагруженных систем, расследую инциденты и снижаю облачные расходы.</span>
     </p>
 
     <!-- Resume button follows the selected language -->
     <div class="cta">
-      <a class="btn" data-l="en" href="resume-en.pdf" download="Gleb_Bakhtin_Resume_EN.pdf">
+      <a class="btn" data-l="en" href="Gleb_Bakhtin_DevOps_Engineer_EN.pdf" download="Gleb_Bakhtin_DevOps_Engineer_EN.pdf">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"/></svg>
         Download resume (PDF)
       </a>
-      <a class="btn" data-l="ru" href="resume-ru.pdf" download="Глеб_Бахтин_Резюме_RU.pdf">
+      <a class="btn" data-l="ru" href="Gleb_Bakhtin_DevOps_Engineer_RU.pdf" download="Gleb_Bakhtin_DevOps_Engineer_RU.pdf">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"/></svg>
         Скачать резюме (PDF)
       </a>
@@ -244,20 +244,20 @@ footer code{font-size:.85em}
       <h3><span data-l="en">Alfa-Bank</span><span data-l="ru">Альфа-Банк</span></h3>
       <p class="meta"><span data-l="en">SRE engineer, March 2025 to September 2026</span><span data-l="ru">SRE-инженер, март 2025 — сентябрь 2026</span></p>
       <ul data-l="en">
-        <li>Kept mission-critical banking systems reliable for 40M users at about 300K RPS, within SLA/SLO targets.</li>
-        <li>Was the only DevOps engineer on self-hosted Sentry for the mobile banking platform, from pilot to production, where it fully replaced Firebase. Responsible for its infrastructure: a highly available install on a 20-node Kubernetes cluster.</li>
-        <li>Built Grafana-based observability that cut incident investigation time by about <span class="metric">60%</span>.</li>
-        <li>Managed infrastructure with Terraform on Yandex Cloud; right-sized test environments and cut cloud costs by <span class="metric">27%</span>.</li>
-        <li>On call: investigated production incidents and ran root cause analysis with ELK, API tracing and microservice diagnostics.</li>
-        <li>Rolled out production releases of API and UI components and checked service health after each deploy.</li>
+        <li>Operated 5 production services on Kubernetes within the mobile banking platform (40M users, ~300K RPS); the team owned root and mission-critical services and cluster infrastructure. Held a 99.9% monthly SLO.</li>
+        <li>Sole DevOps engineer of a self-hosted Sentry platform, from pilot to production, replacing Firebase. Highly available installation on a 20-node Kubernetes cluster (~20M events/day; Helm, Kafka, ClickHouse, PostgreSQL, MongoDB), secrets in SOPS.</li>
+        <li>Built Grafana dashboards for production and test clusters used by all teams and management; median incident time-to-diagnose fell ~<span class="metric">60%</span> (~30 → ~12 min).</li>
+        <li>Rightsized test environments on Yandex Cloud (Terraform), cutting monthly cloud spend <span class="metric">27%</span> versus the pre-optimization baseline.</li>
+        <li>Improved Helm charts, set up GitOps deployment and ArgoCD auto-sync, generated Kubernetes manifests with CUE; maintained Jenkins pipelines.</li>
+        <li>Supported production: API/UI releases with post-deploy verification, on-call, root cause analysis, fixes and alert tuning.</li>
       </ul>
       <ul data-l="ru">
-        <li>Отвечал за надёжность критичных банковских систем: 40 млн пользователей, около 300K RPS, в рамках SLA/SLO.</li>
-        <li>Был единственным DevOps-инженером в проекте self-hosted Sentry для мобильного банка: от пилота до продакшена, где Sentry полностью заменил Firebase. Отвечал за инфраструктуру — отказоустойчивую инсталляцию на 20-нодовом Kubernetes-кластере.</li>
-        <li>Построил observability в Grafana и сократил время разбора инцидентов примерно на <span class="metric">60%</span>.</li>
-        <li>Вёл инфраструктуру через Terraform в Yandex Cloud; оптимизировал тестовые окружения и снизил расходы на облако на <span class="metric">27%</span>.</li>
-        <li>Дежурства: разбирал продакшен-инциденты и проводил RCA с помощью ELK, трассировки API и диагностики микросервисов.</li>
-        <li>Выкатывал продакшен-релизы API- и UI-компонентов и проверял состояние сервисов после деплоя.</li>
+        <li>Эксплуатировал 5 production-сервисов на Kubernetes в мобильном банке (40 млн пользователей, ~300K RPS); отдел отвечал за корневые mission-critical сервисы и инфраструктуру кластера. Поддерживал месячный SLO проекта 99,9%.</li>
+        <li>Единственный DevOps-инженер self-hosted Sentry: от пилота до production, замена Firebase. Отказоустойчивое развёртывание в Kubernetes (20 нод, ~20M событий в сутки; Helm, Kafka, ClickHouse, PostgreSQL, MongoDB), секреты в SOPS.</li>
+        <li>Построил дашборды Grafana для production- и тестового кластеров, которыми пользовались все отделы: медианное время диагностики инцидентов уменьшилось на ~<span class="metric">60%</span> (~30 → ~12 мин).</li>
+        <li>Провёл rightsizing тестовой среды (Terraform, Yandex Cloud): месячные расходы на облако уменьшились на <span class="metric">27%</span>.</li>
+        <li>Дорабатывал Helm-чарты, настраивал GitOps-деплой и автоматическую синхронизацию в ArgoCD, генерировал Kubernetes-манифесты через CUE; поддерживал Jenkins-пайплайны.</li>
+        <li>Сопровождал production: релизы API/UI с проверкой после выкатки, on-call, расследование инцидентов и RCA, устранение первопричин и настройка алертов.</li>
       </ul>
     </article>
 
@@ -265,20 +265,20 @@ footer code{font-size:.85em}
       <h3><span data-l="en">PPR (Programmny Produkt)</span><span data-l="ru">Программный продукт</span></h3>
       <p class="meta"><span data-l="en">DevOps engineer, November 2023 to November 2024</span><span data-l="ru">DevOps-инженер, ноябрь 2023 — ноябрь 2024</span></p>
       <ul data-l="en">
-        <li>Moved ticket machines of the metro and suburban rail payment systems from Windows to Astra Linux: installed the OS, sorted out hardware drivers and wrote an Ansible playbook that now sets up each new machine.</li>
-        <li>Wrote an Ansible role for mass OS updates of tens of thousands of tram fare validators that can resume interrupted runs, cutting manual effort by 70 to 80%.</li>
-        <li>Ran log collection for about 60,000 devices in ELK; ILM policies and a cold storage tier cut storage costs by <span class="metric">40%</span>.</li>
-        <li>Set up monitoring and alerting for the same fleet with Prometheus, Grafana and Zabbix.</li>
+        <li>Handled the infrastructure side of migrating payment systems for metro and public transport from Windows to Astra Linux (a Russian Debian-based OS): OS setup, drivers, Ansible rollout of software built by the team.</li>
+        <li>Ran ELK log collection and processing for ~60,000 devices; introduced Elasticsearch ILM and cold-tier storage, cutting storage costs <span class="metric">40%</span>.</li>
+        <li>Configured monitoring and alerting (Prometheus, Grafana, Zabbix) for the infrastructure of ~60,000 devices.</li>
+        <li>Built an idempotent Ansible role for OS updates on 60,000 devices (bus fare validators): manual cycle 3 h → 30 min.</li>
         <li>Built a GitLab CI pipeline (Docker + Ansible) that cut environment provisioning from 2 hours to 15 minutes.</li>
-        <li>Maintained production and test environments and ran zero-downtime infrastructure releases.</li>
+        <li>Administered two Kubernetes clusters (metro and suburban rail), PostgreSQL and MongoDB.</li>
       </ul>
       <ul data-l="ru">
-        <li>Переводил билетные автоматы платёжных систем метро и ЦППК с Windows на Astra Linux: ставил ОС, подбирал драйверы под оборудование и написал Ansible-плейбук, который теперь настраивает каждый новый автомат.</li>
-        <li>Написал Ansible-роль для массового обновления ОС на десятках тысяч трамвайных валидаторов с возможностью продолжить прерванное обновление; ручной работы стало меньше на 70–80%.</li>
-        <li>Вёл сбор логов примерно с 60 000 устройств в ELK; ILM-политики и холодное хранилище снизили расходы на хранение на <span class="metric">40%</span>.</li>
-        <li>Настроил мониторинг и алертинг для этого парка на Prometheus, Grafana и Zabbix.</li>
-        <li>Собрал пайплайн GitLab CI (Docker + Ansible), который сократил развёртывание окружения с 2 часов до 15 минут.</li>
-        <li>Поддерживал продакшен и тестовые окружения, проводил инфраструктурные релизы без простоя.</li>
+        <li>Отвечал за инфраструктурную часть миграции платёжных систем метро и ЦППК с Windows на Astra Linux: ОС, драйверы, раскатка через Ansible.</li>
+        <li>Вёл сбор логов с ~60 000 устройств в ELK; ILM-политики и cold-tier снизили затраты на хранение на <span class="metric">40%</span>.</li>
+        <li>Настроил мониторинг и алертинг (Prometheus, Grafana, Zabbix) для инфраструктуры из ~60 000 устройств.</li>
+        <li>Разработал идемпотентную Ansible-роль обновления ОС для 60 000 устройств: ручной цикл 3 ч → 30 мин.</li>
+        <li>Собрал GitLab CI-пайплайн (Docker + Ansible): развёртывание окружения с 2 часов до 15 минут.</li>
+        <li>Администрировал два Kubernetes-кластера (метро и ЦППК), PostgreSQL и MongoDB.</li>
       </ul>
     </article>
 
@@ -286,11 +286,11 @@ footer code{font-size:.85em}
       <h3>Elfin</h3>
       <p class="meta"><span data-l="en">Technical support engineer, December 2021 to November 2023</span><span data-l="ru">Инженер техподдержки, декабрь 2021 — ноябрь 2023</span></p>
       <ul data-l="en">
-        <li>Supported users of a bank guarantee platform and the office; handled smaller tasks in ELK, Redis and Sentry and on hosts.</li>
+        <li>Supported a bank guarantee issuance platform (ELK, Redis, Sentry, hosts).</li>
         <li>Wrote a Telegram bot for booking office desks (Python, SQLite, Docker): about 20 developers pick a date and a desk on a floor map instead of negotiating in chat. The team uses it regularly.</li>
       </ul>
       <ul data-l="ru">
-        <li>Поддерживал пользователей платформы выдачи банковских гарантий и офис; решал небольшие задачи в ELK, Redis, Sentry и на хостах.</li>
+        <li>Поддерживал платформу выдачи банковских гарантий (ELK, Redis, Sentry, хосты).</li>
         <li>Написал Telegram-бота для бронирования рабочих мест (Python, SQLite, Docker): около 20 разработчиков выбирают дату и стол по карте, а не договариваются в чате. Команда пользуется им регулярно.</li>
       </ul>
     </article>
@@ -323,10 +323,12 @@ footer code{font-size:.85em}
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-helm">Helm</button></li>
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-argo">ArgoCD (GitOps)</button></li>
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-linux">Linux</button></li>
+        <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-istio">Istio</button></li>
+        <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-nginx">Nginx</button></li>
       </ul>
       <div class="note" id="n-k8s" hidden><h4>Kubernetes</h4>
-        <p data-l="en">I worked actively with Kubernetes at my last two companies. At Alfa-Bank I operated production Kubernetes for the mobile bank: 40M users and about 300K RPS. I was also the only DevOps engineer on self-hosted Sentry, a highly available install on a 20-node cluster that went from pilot to production. At PPR (Programmny Produkt) I administered two clusters: one for the metro payment systems and one for suburban rail (CPPK).</p>
-        <p data-l="ru">Активно работал с Kubernetes в двух последних компаниях. В Альфа-Банке эксплуатировал продакшен Kubernetes мобильного банка: 40 млн пользователей, около 300K RPS. Был единственным DevOps-инженером в проекте self-hosted Sentry: отказоустойчивая инсталляция на 20-нодовом кластере прошла путь от пилота до продакшена. В «Программном продукте» администрировал два кластера: метро и ЦППК.</p>
+        <p data-l="en">I worked actively with Kubernetes at my last two companies. At Alfa-Bank I operated 5 production services on Kubernetes in the mobile bank (40M users, ~300K RPS) and held a 99.9% monthly SLO. I was also the sole DevOps engineer of self-hosted Sentry, a highly available install on a 20-node cluster that went from pilot to production. At PPR (Programmny Produkt) I administered two clusters: one for the metro payment systems and one for suburban rail (CPPK).</p>
+        <p data-l="ru">Активно работал с Kubernetes в двух последних компаниях. В Альфа-Банке эксплуатировал 5 production-сервисов на Kubernetes в мобильном банке (40 млн пользователей, ~300K RPS) и поддерживал месячный SLO 99,9%. Был единственным DevOps-инженером в проекте self-hosted Sentry: отказоустойчивая инсталляция на 20-нодовом кластере прошла путь от пилота до продакшена. В «Программном продукте» администрировал два кластера: метро и ЦППК.</p>
       </div>
       <div class="note" id="n-docker" hidden><h4>Docker</h4>
         <p data-l="en">At PPR (Programmny Produkt) I built a GitLab CI pipeline on Docker and Ansible that brought environment provisioning down from 2 hours to 15 minutes.</p>
@@ -337,20 +339,29 @@ footer code{font-size:.85em}
         <p data-l="ru">В Альфа-Банке развёртывал и обновлял сервисы в Kubernetes с помощью Helm-чартов (включая self-hosted Sentry), настраивал параметры через values.yaml под конкретное окружение. Участвовал в переходе на деплой через Helm, на котором потом строились канареечные релизы.</p>
       </div>
       <div class="note" id="n-argo" hidden><h4>ArgoCD</h4>
-        <p data-l="en">When Alfa-Bank moved its test environment to ArgoCD, I wrote the configuration in CUE and synced the changes to the cluster.</p>
-        <p data-l="ru">При переводе тестовой среды Альфа-Банка на ArgoCD писал конфигурацию на CUE и синхронизировал изменения с кластером.</p>
+        <p data-l="en">At Alfa-Bank I set up GitOps deployment and ArgoCD auto-sync. When the test environment moved to ArgoCD, I wrote its configuration in CUE.</p>
+        <p data-l="ru">В Альфа-Банке настраивал GitOps-деплой и автоматическую синхронизацию в ArgoCD. При переводе тестовой среды на ArgoCD писал её конфигурацию на CUE.</p>
       </div>
       <div class="note" id="n-linux" hidden><h4>Linux</h4>
-        <p data-l="en">I moved ticket machines for metro and suburban rail payments from Windows to Astra Linux, a Russian Debian-based OS: installed the system, found and configured drivers for the hardware, then automated the whole setup with Ansible. I also rolled out OS updates to tens of thousands of fare validators.</p>
-        <p data-l="ru">Перевёл билетные автоматы платёжных систем метро и ЦППК с Windows на Astra Linux: ставил систему, подбирал и настраивал драйверы под оборудование, потом автоматизировал всю настройку через Ansible. Обновлял ОС на десятках тысяч валидаторов.</p>
+        <p data-l="en">I moved ticket machines for metro and suburban rail payments from Windows to Astra Linux, a Russian Debian-based OS: installed the system, found and configured drivers for the hardware, and rolled it out with Ansible. I also wrote an idempotent Ansible role for OS updates on 60,000 bus fare validators.</p>
+        <p data-l="ru">Перевёл билетные автоматы платёжных систем метро и ЦППК с Windows на Astra Linux: ставил систему, подбирал и настраивал драйверы под оборудование, раскатывал через Ansible. Написал идемпотентную Ansible-роль обновления ОС для 60 000 устройств.</p>
+      </div>
+      <div class="note" id="n-istio" hidden><h4>Istio</h4>
+        <p data-l="en">Worked with Istio at Alfa-Bank on production Kubernetes services: issued and rotated certificates for Istio (mTLS), helped diagnose service-to-service traffic issues (routing, sidecar proxies), and used Grafana/Prometheus metrics.</p>
+        <p data-l="ru">Работал с Istio в Альфа-Банке на production-сервисах Kubernetes: выпускал и ротировал сертификаты для Istio (mTLS), участвовал в диагностике проблем с трафиком между сервисами (маршрутизация, sidecar-прокси), смотрел метрики в Grafana/Prometheus.</p>
+      </div>
+      <div class="note" id="n-nginx" hidden><h4>Nginx</h4>
+        <p data-l="en">Worked with nginx at Alfa-Bank on production Kubernetes services: wrote location blocks and proxy rules to backends, issued and installed TLS certificates.</p>
+        <p data-l="ru">Работал с nginx в Альфа-Банке на production-сервисах Kubernetes: прописывал location-блоки и проксирование на бэкенды, выпускал и устанавливал TLS-сертификаты.</p>
       </div>
     </div>
 
     <div class="sk-group">
-      <h3 class="sk-label">CI/CD</h3>
+      <h3 class="sk-label"><span data-l="en">CI/CD and version control</span><span data-l="ru">CI/CD и контроль версий</span></h3>
       <ul class="chips">
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-gitlab">GitLab CI</button></li>
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-jenkins">Jenkins</button></li>
+        <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-git">Git</button></li>
       </ul>
       <div class="note" id="n-gitlab" hidden><h4>GitLab CI</h4>
         <p data-l="en">At PPR (Programmny Produkt) I built pipelines for the metro and suburban rail payment systems, including one on Docker and Ansible that cut environment provisioning from 2 hours to 15 minutes.</p>
@@ -359,6 +370,10 @@ footer code{font-size:.85em}
       <div class="note" id="n-jenkins" hidden><h4>Jenkins</h4>
         <p data-l="en">At Alfa-Bank I edited pipelines, connected repositories and set up builds that trigger on commits.</p>
         <p data-l="ru">В Альфа-Банке правил пайплайны, подключал репозитории и настраивал запуск сборок по коммитам.</p>
+      </div>
+      <div class="note" id="n-git" hidden><h4>Git</h4>
+        <p data-l="en">Daily Git user for the past two years — feature branching, merge requests, code review, and release tagging, plus GitOps workflows where Git is the source of truth for Kubernetes deployments.</p>
+        <p data-l="ru">Работаю с Git ежедневно последние два года — feature-бранчи, merge request'ы, код-ревью, релизные теги. Плюс GitOps-процессы, где Git — источник истины для деплоймента в Kubernetes.</p>
       </div>
     </div>
 
@@ -369,12 +384,12 @@ footer code{font-size:.85em}
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-yc">Yandex Cloud</button></li>
       </ul>
       <div class="note" id="n-tf" hidden><h4>Terraform</h4>
-        <p data-l="en">At Alfa-Bank I managed infrastructure as code with Terraform on Yandex Cloud. Right-sizing test environments cut cloud costs by 27%.</p>
-        <p data-l="ru">В Альфа-Банке вёл инфраструктуру как код на Terraform в Yandex Cloud. Пересмотрел размеры тестовых окружений и снизил расходы на облако на 27%.</p>
+        <p data-l="en">At Alfa-Bank I rightsized test environments on Yandex Cloud with Terraform, cutting monthly cloud spend 27% versus the pre-optimization baseline.</p>
+        <p data-l="ru">В Альфа-Банке провёл rightsizing тестовой среды в Yandex Cloud через Terraform: месячные расходы на облако уменьшились на 27%.</p>
       </div>
       <div class="note" id="n-yc" hidden><h4>Yandex Cloud</h4>
-        <p data-l="en">At Alfa-Bank I managed infrastructure on Yandex Cloud through Terraform; right-sizing test environments saved 27% of cloud costs. In 2024 I completed the Yandex Cloud course on Docker.</p>
-        <p data-l="ru">В Альфа-Банке управлял инфраструктурой в Yandex Cloud через Terraform; оптимизация тестовых окружений сэкономила 27% расходов на облако. В 2024 году прошёл курс Yandex Cloud по Docker.</p>
+        <p data-l="en">At Alfa-Bank I rightsized test environments on Yandex Cloud with Terraform and cut monthly cloud spend 27%. In 2024 I completed the Yandex Cloud course on Docker.</p>
+        <p data-l="ru">В Альфа-Банке провёл rightsizing тестовой среды в Yandex Cloud через Terraform и снизил месячные расходы на 27%. В 2024 году прошёл курс Yandex Cloud по Docker.</p>
       </div>
     </div>
 
@@ -397,8 +412,8 @@ footer code{font-size:.85em}
         <p data-l="ru">Использовал в Альфа-Банке: в каждом кластере была своя инсталляция. Настраивал алерты и сбор метрик (scraping).</p>
       </div>
       <div class="note" id="n-grafana" hidden><h4>Grafana</h4>
-        <p data-l="en">At Alfa-Bank I built many dashboards that sped up incident analysis and shipping code to production. Incident investigation time dropped by about 60%.</p>
-        <p data-l="ru">В Альфа-Банке сделал много дашбордов, которые ускорили разбор инцидентов и поставку кода в прод. Время разбора инцидентов сократилось примерно на 60%.</p>
+        <p data-l="en">At Alfa-Bank I built dashboards for the production and test clusters that all teams and management used. Median incident time-to-diagnose fell about 60%, from ~30 to ~12 minutes.</p>
+        <p data-l="ru">В Альфа-Банке построил дашборды для production- и тестового кластеров, которыми пользовались все отделы. Медианное время диагностики инцидентов уменьшилось примерно на 60%: с ~30 до ~12 минут.</p>
       </div>
       <div class="note" id="n-zabbix" hidden><h4>Zabbix</h4>
         <p data-l="en">At PPR (Programmny Produkt) Zabbix was part of the monitoring and alerting for about 60,000 devices, alongside Prometheus and Grafana. I also upgraded it to new versions.</p>
@@ -409,13 +424,13 @@ footer code{font-size:.85em}
         <p data-l="ru">В «Программном продукте» вёл сбор логов примерно с 60 000 устройств; ILM-политики и холодное хранилище снизили расходы на хранение на 40%. В Альфа-Банке на дежурствах искал по ELK причины продакшен-инцидентов.</p>
       </div>
       <div class="note" id="n-sentry" hidden><h4>Sentry</h4>
-        <p data-l="en">At Alfa-Bank I was the only DevOps engineer on self-hosted Sentry for the mobile banking platform. I was responsible for its infrastructure: a highly available install on a 20-node Kubernetes cluster with Kafka, sharded ClickHouse, PostgreSQL and MongoDB underneath. It started as a pilot, went to production and fully replaced Firebase.</p>
-        <p data-l="ru">В Альфа-Банке был единственным DevOps-инженером в проекте self-hosted Sentry для мобильного банка. Отвечал за инфраструктуру: отказоустойчивую инсталляцию на 20-нодовом Kubernetes-кластере с Kafka, шардированным ClickHouse, PostgreSQL и MongoDB. Проект начинался как пилот, ушёл в продакшен и полностью заменил Firebase.</p>
+        <p data-l="en">At Alfa-Bank I was the only DevOps engineer on self-hosted Sentry for the mobile banking platform. I was responsible for its infrastructure: a highly available install on a 20-node Kubernetes cluster handling ~20M events a day, with Kafka, sharded ClickHouse, PostgreSQL and MongoDB underneath and secrets in SOPS. It started as a pilot, went to production and fully replaced Firebase.</p>
+        <p data-l="ru">В Альфа-Банке был единственным DevOps-инженером в проекте self-hosted Sentry для мобильного банка. Отвечал за инфраструктуру: отказоустойчивую инсталляцию на 20-нодовом Kubernetes-кластере (~20M событий в сутки) с Kafka, шардированным ClickHouse, PostgreSQL и MongoDB, секреты в SOPS. Проект начинался как пилот, ушёл в продакшен и полностью заменил Firebase.</p>
       </div>
     </div>
 
     <div class="sk-group">
-      <h3 class="sk-label"><span data-l="en">Data and streaming</span><span data-l="ru">Данные и стриминг</span></h3>
+      <h3 class="sk-label"><span data-l="en">Databases and streaming</span><span data-l="ru">Базы данных и стриминг</span></h3>
       <ul class="chips">
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-kafka">Kafka</button></li>
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-ch">ClickHouse</button></li>
@@ -451,10 +466,15 @@ footer code{font-size:.85em}
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-ansible">Ansible</button></li>
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-bash">Bash</button></li>
         <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-python">Python</button></li>
+        <li><button type="button" class="chip" aria-expanded="false" aria-controls="n-cue">CUE</button></li>
       </ul>
       <div class="note" id="n-ansible" hidden><h4>Ansible</h4>
-        <p data-l="en">At Alfa-Bank I wrote many roles for updating infrastructure components. At PPR (Programmny Produkt) I wrote a role that updates the OS on tens of thousands of tram fare validators and can resume interrupted runs, which cut manual effort by 70 to 80%, and a playbook that sets up a new ticket machine on Astra Linux.</p>
-        <p data-l="ru">В Альфа-Банке написал много ролей для обновления компонентов инфраструктуры. В «Программном продукте» написал роль для массового обновления ОС на десятках тысяч трамвайных валидаторов, которая умеет продолжать прерванные обновления (ручной работы стало меньше на 70–80%), и плейбук, который настраивает новый билетный автомат на Astra Linux.</p>
+        <p data-l="en">At Alfa-Bank I wrote many roles for updating infrastructure components. At PPR (Programmny Produkt) I built an idempotent role for OS updates on 60,000 bus fare validators that cut the manual cycle from 3 hours to 30 minutes, and handled the Ansible rollout for the move of payment systems to Astra Linux.</p>
+        <p data-l="ru">В Альфа-Банке написал много ролей для обновления компонентов инфраструктуры. В «Программном продукте» разработал идемпотентную роль обновления ОС для 60 000 устройств (ручной цикл 3 ч → 30 мин) и вёл раскатку через Ansible при переводе платёжных систем на Astra Linux.</p>
+      </div>
+      <div class="note" id="n-cue" hidden><h4>CUE</h4>
+        <p data-l="en">At Alfa-Bank I generated Kubernetes manifests with CUE, including the configuration for moving the test environment to ArgoCD.</p>
+        <p data-l="ru">В Альфа-Банке генерировал Kubernetes-манифесты через CUE, в том числе конфигурацию для перевода тестовой среды на ArgoCD.</p>
       </div>
       <div class="note" id="n-bash" hidden><h4>Bash</h4>
         <p data-l="en">Wrote scripts for Linux servers: backups, service and disk health checks, cleanup of old logs and artifacts, and small automations run from cron.</p>
@@ -492,7 +512,7 @@ footer code{font-size:.85em}
   <section id="education">
     <h2><span data-l="en">Education and courses</span><span data-l="ru">Образование и курсы</span></h2>
     <ul class="edu">
-      <li><span class="yr">2019–2023</span><span><span data-l="en">MTI, Applied Computer Science</span><span data-l="ru">МТИ, прикладная информатика</span></span></li>
+      <li><span class="yr">2019–2023</span><span><span data-l="en">MTI (Moscow Technological Institute), Bachelor of Applied Computer Science</span><span data-l="ru">Московский технологический институт (МТИ), бакалавр, прикладная информатика</span></span></li>
       <li><span class="yr">2024</span><span><span data-l="en">Yandex Cloud, Docker</span><span data-l="ru">Yandex Cloud, Docker</span></span></li>
       <li><span class="yr">2026</span><span><span data-l="en">Alfa Academy, Application Security</span><span data-l="ru">Альфа-Академия, AppSec</span></span></li>
       <li><span class="yr"><span data-l="en">English</span><span data-l="ru">Английский</span></span><span>B1 (Intermediate)</span></li>
@@ -618,7 +638,7 @@ __COMMIT_SHA__</code></a></p>
     });
     if(!metrics.length)return;
 
-<!-- Metric animation -->
+    // Metric animation
     var start;
     function frame(now){
       if(start===undefined)start=now;
